@@ -1,0 +1,188 @@
+.slider {
+  padding: 20px 0 20px;
+
+  &__wrapper {
+    width: 100%;
+    overflow: hidden; // Предотвращает горизонтальный скролл
+  }
+
+  &__content {
+    display: flex;
+    justify-content: space-between; // Добавлено
+    gap: 50px;
+    margin: 87px 0 123px 0;
+    width: 100%; // Добавлено
+    max-width: 1200px; // Добавлено (или ваша максимальная ширина)
+    margin-left: auto; // Добавлено
+    margin-right: auto; // Добавлено
+  }
+
+  &__left {
+    max-width: 442px;
+    padding: 65px 0 0 0;
+    flex: 0 0 auto; // Добавлено
+  }
+
+  &__right {
+    max-width: 800px;
+    min-width: 0; // Важно для предотвращения переполнения
+  }
+
+  // Остальные стили остаются без изменений
+  &__title {
+    font-size: 27px;
+    line-height: 139%;
+    letter-spacing: -0.07em;
+    color: $color-bronze-orange;
+    text-transform: uppercase;
+    max-width: 253px;
+    margin: 0 0 24px 0;
+    position: relative;
+  }
+
+  &__title-underline {
+    position: absolute;
+    top: 30px;
+    right: 0px;
+  }
+
+  &__text {
+    font-family: "NunitoSans", "Arial", sans-serif;
+    margin: 0 0 52px 0;
+    font-size: 14px;
+    line-height: 191%;
+  }
+
+  &__list {
+    padding: 0;
+    margin: 0 0 80px 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 161px 1fr;
+    gap: 36px 29px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__top-text {
+    font-size: 18px;
+    line-height: 139%;
+    color: $color-bronze-orange;
+    text-transform: uppercase;
+    margin: 0 0 9px 0;
+  }
+
+  &__bottom-text {
+    font-family: "NunitoSans", "Arial", sans-serif;
+    font-size: 13px;
+    line-height: 134%;
+  }
+
+  &__navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+
+  &__navigation-btn {
+    background-color: transparent;
+    border: none;
+    padding: 5px 0;
+    cursor: pointer;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.7;
+    }
+
+    &:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+  }
+
+  &__navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 0;
+  }
+
+  &__navigation-rounds {
+    display: flex;
+    align-items: center;
+    gap: 17.5px;
+    padding: 0;
+  }
+
+  &__navigation-round {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: $color-white-30;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &--active {
+      background-color: $color-white;
+    }
+
+    &:hover {
+      background-color: rgba(212, 163, 115, 0.7);
+    }
+  }
+
+  &__list-swiper {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  &__top {
+    display: flex;
+    gap: 60.5px;
+    margin: 0 0 45px 0;
+  }
+
+  &__link {
+    color: $color-white-30;
+    font-size: 14px;
+    line-height: 139%;
+    text-transform: uppercase;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: $color-white-30;
+      opacity: 0;
+      transition: opacity 0.3s ease, background-color 0.3s ease;
+    }
+
+    &:hover {
+      color: $color-bronze-orange;
+    }
+
+    &--active {
+      color: $color-bronze-orange;
+
+      &::after {
+        opacity: 1;
+        background-color: $color-bronze-orange;
+      }
+
+      &:hover::after {
+        opacity: 1;
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+
+  <title>Completed projects</title>
+</head>
+
+<body>
+
+  <main>
+    <section class="slider">
+      <div class="container">
+        <div class="slider__wrapper">
+
+          <div class="loading" id="loadingMessage">
+            Загрузка данных...
+          </div>
+          <div class="error-message" id="errorMessage" style="display: none;">
+            <strong>Ошибка:</strong> Не удалось загрузить данные. Проверьте наличие файла data.json.
+          </div>
+
+          <div class="slider__content" id="sliderContent" style="display: none;">
+
+            <div class="slider__left">
+              <h1 class="slider__title">Completed projects
+                <span class="slider__title-underline">
+                  <svg width="92" height="1" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#title-underline"></use>
+                  </svg>
+                </span>
+
+              </h1>
+              <p class="slider__text">Only a&nbsp;small part of&nbsp;the work performed by&nbsp;our company
+                is&nbsp;presented on&nbsp;the site. For 14&nbsp;years on&nbsp;in&nbsp;the construction <br />
+                market we&nbsp;have made happy more than 1000 families</p>
+
+              <ul class="slider__list">
+                <!-- <li class="slider__item">
+                <span class="slider__top-text">City:</span>
+                <span class="slider__bottom-text">Rostov-on-Don</span>
+                <span class="slider__bottom-text">LCD admiral</span>
+              </li>
+
+              <li class="slider__item">
+                <span class="slider__top-text">apartment area:</span>
+                <span class="slider__bottom-text">81 m2</span>
+              </li>
+
+              <li class="slider__item">
+                <span class="slider__top-text">Repair time:</span>
+                <span class="slider__bottom-text">3.5 months</span>
+              </li>
+
+              <li class="slider__item">
+                <span class="slider__top-text">Repair Cost:</span>
+                <span class="slider__bottom-text">Upon request</span>
+              </li> -->
+              </ul>
+
+              <div class="slider__navigation">
+                <button class="slider__navigation-btn slider__navigation-btn--prev" disabled type="button">
+                  <svg width="42" height="14" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-arrow-prev"></use>
+                  </svg>
+                </button>
+                <div class="slider__navigation-rounds">
+                  <span class="slider__navigation-round slider__navigation-round--active"></span>
+                  <span class="slider__navigation-round slider__navigation-round"></span>
+                  <span class="slider__navigation-round slider__navigation-round"></span>
+                </div>
+                <button class="slider__navigation-btn slider__navigation-btn--next" type="button">
+                  <svg width="42" height="14" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-arrow-next"></use>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="slider__right">
+              <div class="slider__top">
+                <a href="#" class="slider__link slider__link--active">Rostov-on-Don, Admiral
+                </a>
+                <a href="#" class="slider__link">Sochi Thieves
+                </a>
+                <a href="#" class="slider__link">Rostov-on-Don Patriotic
+                </a>
+              </div>
+
+              <div class="swiper">
+                <div class="swiper-wrapper">
+                  <!-- Слайды будут добавляться сюда динамически -->
+                </div>
+
+              </div>
+
+
+            </div>
+          </div>
+
+
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./js/components/slider.js"></script>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+
+</body>
+
+</html>
